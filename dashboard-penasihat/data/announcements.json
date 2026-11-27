@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "tarikh": "2024-11-25",
+    "tajuk": "Tarikh Akhir Hantar Tugasan Projek Akhir",
+    "kandungan": "Semua pelajar dikehendaki menghantar laporan projek akhir sebelum 30 November 2024, jam 11:59 malam melalui portal rasmi universiti.",
+    "kategori": "penting",
+    "aktif": true
+  },
+  {
+    "id": 2,
+    "tarikh": "2024-11-20",
+    "tajuk": "Mesyuarat Pelajar bersama Penasihat Akademik",
+    "kandungan": "Mesyuarat akan diadakan pada Isnin, 2 Disember 2024 jam 9:00 pagi di Bilik Penasihat Akademik, Blok A, Tingkat 2.",
+    "kategori": "mesyuarat",
+    "aktif": true
+  },
+  {
+    "id": 3,
+    "tarikh": "2024-11-15",
+    "tajuk": "Pendaftaran Kursus Semester 2 2024/2025",
+    "kandungan": "Pendaftaran kursus untuk Semester 2 2024/2025 akan dibuka pada 10 Disember 2024. Pastikan anda merujuk struktur kursus yang telah ditetapkan.",
+    "kategori": "akademik",
+    "aktif": true
+  },
+  {
+    "id": 4,
+    "tarikh": "2024-11-10",
+    "tajuk": "Program Motivasi & Kerjaya",
+    "kandungan": "Pelajar digalakkan hadir ke Program Motivasi & Kerjaya anjuran Jabatan pada 5 Disember 2024 jam 2:00 petang di Dewan Kuliah Utama.",
+    "kategori": "program",
+    "aktif": true
+  }
+]

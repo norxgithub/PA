@@ -1,0 +1,891 @@
+/* ============================================================
+   Dashboard Penasihat Akademik — style.css
+   ============================================================ */
+
+/* ---- CSS Variables ---- */
+:root {
+  --primary:        #1e3a5f;
+  --primary-light:  #2c5282;
+  --primary-hover:  #163050;
+  --accent:         #c8972a;
+  --accent-light:   #f6e7c1;
+  --success:        #2e7d32;
+  --success-bg:     #e8f5e9;
+  --danger:         #c62828;
+  --danger-bg:      #ffebee;
+  --warn:           #f57f17;
+  --warn-bg:        #fff8e1;
+  --info:           #1565c0;
+  --info-bg:        #e3f2fd;
+
+  --bg:             #f4f6f9;
+  --surface:        #ffffff;
+  --surface-alt:    #f9fafb;
+  --border:         #d0d7de;
+  --border-light:   #e8ecf0;
+  --text:           #1a2332;
+  --text-muted:     #5a6679;
+  --text-light:     #8a95a3;
+
+  --radius-sm:      6px;
+  --radius:         10px;
+  --radius-lg:      16px;
+  --shadow-sm:      0 1px 3px rgba(0,0,0,.08);
+  --shadow:         0 2px 8px rgba(0,0,0,.10);
+  --shadow-lg:      0 8px 24px rgba(0,0,0,.14);
+
+  --header-h:       64px;
+  --nav-h:          52px;
+  --font:           -apple-system, "Segoe UI", system-ui, sans-serif;
+}
+
+/* ---- Reset & Base ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: 15px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { color: var(--primary-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* ============================================================
+   LOGIN PAGE
+   ============================================================ */
+body.login-page {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 60%, #3a7bd5 100%);
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.login-container {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: var(--shadow-lg);
+  animation: fadeInUp .4s ease;
+}
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-icon {
+  font-size: 3rem;
+  line-height: 1;
+  margin-bottom: .75rem;
+}
+
+.login-logo h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1.3;
+}
+
+.login-subtitle {
+  margin-top: .4rem;
+  font-size: .875rem;
+  color: var(--text-muted);
+}
+
+.login-form { display: flex; flex-direction: column; gap: 1.25rem; }
+
+.form-group { display: flex; flex-direction: column; gap: .4rem; }
+
+.form-group label {
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: .7rem 2.8rem .7rem .9rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: .95rem;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--surface);
+  transition: border-color .2s;
+  outline: none;
+}
+
+.password-wrapper input:focus { border-color: var(--primary-light); }
+.password-wrapper input.error { border-color: var(--danger); }
+
+.toggle-pw {
+  position: absolute;
+  right: .6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  opacity: .6;
+  padding: .2rem;
+}
+.toggle-pw:hover { opacity: 1; }
+
+.form-error {
+  font-size: .85rem;
+  color: var(--danger);
+  min-height: 1.2em;
+  font-weight: 500;
+}
+
+.btn-login {
+  width: 100%;
+  padding: .8rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  transition: background .2s;
+  font-family: var(--font);
+}
+.btn-login:hover { background: var(--primary-hover); }
+.btn-login:disabled { opacity: .6; cursor: not-allowed; }
+
+.btn-spinner {
+  display: none;
+  width: 16px; height: 16px;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin .7s linear infinite;
+}
+.btn-login.loading .btn-spinner { display: inline-block; }
+.btn-login.loading .btn-text { display: none; }
+
+.login-footer-note {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: .8rem;
+  color: var(--text-light);
+}
+
+body.login-page .page-footer {
+  margin-top: 1.5rem;
+  color: rgba(255,255,255,.55);
+  font-size: .78rem;
+  text-align: center;
+}
+
+/* ============================================================
+   DASHBOARD PAGE
+   ============================================================ */
+
+/* -- Header -- */
+.dash-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: var(--header-h);
+  background: var(--primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  overflow: hidden;
+}
+
+.header-icon { font-size: 1.75rem; flex-shrink: 0; }
+
+.header-titles { overflow: hidden; }
+
+.header-titles h1 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #fff;
+}
+
+.header-subtitle {
+  font-size: .78rem;
+  color: rgba(255,255,255,.7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  flex-shrink: 0;
+}
+
+.semester-badge {
+  background: rgba(255,255,255,.15);
+  border: 1px solid rgba(255,255,255,.25);
+  color: #fff;
+  font-size: .78rem;
+  font-weight: 600;
+  padding: .3rem .7rem;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.btn-logout {
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.25);
+  color: #fff;
+  font-size: .8rem;
+  font-weight: 600;
+  padding: .4rem .9rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-family: var(--font);
+  transition: background .2s;
+  white-space: nowrap;
+}
+.btn-logout:hover { background: rgba(255,255,255,.22); }
+
+/* -- Navigation -- */
+.dash-nav {
+  background: var(--surface);
+  border-bottom: 2px solid var(--border-light);
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  box-shadow: var(--shadow-sm);
+}
+.dash-nav::-webkit-scrollbar { display: none; }
+
+.nav-tab {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  padding: 0 1.25rem;
+  height: var(--nav-h);
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  font-size: .88rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: var(--font);
+  transition: color .2s, border-color .2s, background .2s;
+  flex-shrink: 0;
+}
+.nav-tab:hover { background: var(--surface-alt); color: var(--primary); }
+.nav-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+  font-weight: 700;
+}
+
+.tab-icon { font-size: 1.1rem; }
+.tab-label { }
+
+/* -- Main Content -- */
+.dash-main {
+  flex: 1;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem;
+}
+
+.tab-content { display: none; }
+.tab-content.active { display: block; animation: fadeInUp .3s ease; }
+
+/* -- Section Header -- */
+.section-header { margin-bottom: 1.5rem; }
+.section-header h2 { font-size: 1.3rem; font-weight: 700; color: var(--primary); }
+.section-desc { margin-top: .3rem; font-size: .88rem; color: var(--text-muted); }
+
+/* ============================================================
+   HEBAHAN / ANNOUNCEMENTS
+   ============================================================ */
+.announcement-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.announcement-card {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--border);
+  transition: box-shadow .2s, transform .15s;
+  cursor: default;
+}
+.announcement-card:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.announcement-card.kategori-penting { border-left-color: var(--danger); }
+.announcement-card.kategori-mesyuarat { border-left-color: var(--info); }
+.announcement-card.kategori-akademik { border-left-color: var(--success); }
+.announcement-card.kategori-program { border-left-color: var(--accent); }
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: .6rem;
+  gap: .5rem;
+}
+
+.card-kategori {
+  font-size: .72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  padding: .2rem .55rem;
+  border-radius: 4px;
+}
+
+.kategori-penting .card-kategori { background: var(--danger-bg); color: var(--danger); }
+.kategori-mesyuarat .card-kategori { background: var(--info-bg); color: var(--info); }
+.kategori-akademik .card-kategori { background: var(--success-bg); color: var(--success); }
+.kategori-program .card-kategori { background: var(--accent-light); color: #7a5500; }
+
+.card-tarikh { font-size: .78rem; color: var(--text-light); }
+
+.card-tajuk {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: .5rem;
+  line-height: 1.4;
+}
+
+.card-kandungan {
+  font-size: .875rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   PDF VIEWER (Kalender)
+   ============================================================ */
+.pdf-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: .9rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.pdf-label { font-weight: 600; color: var(--text); font-size: .95rem; }
+
+.pdf-buttons { display: flex; gap: .6rem; flex-wrap: wrap; }
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .45rem .9rem;
+  background: var(--surface-alt);
+  border: 1.5px solid var(--border);
+  color: var(--primary);
+  border-radius: var(--radius-sm);
+  font-size: .85rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font);
+  transition: background .2s, border-color .2s;
+  text-decoration: none;
+}
+.btn-secondary:hover { background: var(--border-light); border-color: var(--primary-light); text-decoration: none; }
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .55rem 1.1rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: .88rem;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font);
+  text-decoration: none;
+  transition: background .2s;
+}
+.btn-primary:hover { background: var(--primary-hover); text-decoration: none; }
+
+.pdf-viewer-wrap {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  min-height: 600px;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: 700px;
+  border: none;
+  display: block;
+}
+
+.pdf-fallback {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem;
+  text-align: center;
+  min-height: 300px;
+}
+.pdf-fallback.visible { display: flex; }
+.fallback-icon { font-size: 3rem; }
+
+/* ============================================================
+   STRUKTUR KURSUS
+   ============================================================ */
+.kursus-filter, .jadual-filter, .anugerah-filter {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.kursus-filter label, .jadual-filter label, .anugerah-filter label {
+  font-weight: 600;
+  font-size: .9rem;
+  color: var(--text);
+}
+
+.select-input {
+  padding: .5rem .9rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: .9rem;
+  font-family: var(--font);
+  color: var(--text);
+  background: var(--surface);
+  cursor: pointer;
+  outline: none;
+  transition: border-color .2s;
+  min-width: 220px;
+}
+.select-input:focus { border-color: var(--primary-light); }
+
+.kursus-summary {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.kursus-stat {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  padding: .75rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+  font-size: .88rem;
+}
+
+.kursus-stat strong { display: block; font-size: 1.5rem; color: var(--primary); font-weight: 800; }
+
+.kursus-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  overflow-x: auto;
+}
+
+table.kursus-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+
+.kursus-table thead {
+  background: var(--primary);
+  color: #fff;
+}
+
+.kursus-table th {
+  padding: .75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: .82rem;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  white-space: nowrap;
+}
+
+.kursus-table td {
+  padding: .7rem 1rem;
+  border-bottom: 1px solid var(--border-light);
+  color: var(--text);
+  vertical-align: middle;
+}
+
+.kursus-table tbody tr:last-child td { border-bottom: none; }
+.kursus-table tbody tr:hover { background: var(--surface-alt); }
+
+.badge-jenis {
+  display: inline-block;
+  font-size: .72rem;
+  font-weight: 700;
+  padding: .2rem .55rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.badge-teras { background: #e3f2fd; color: #1565c0; }
+.badge-elektif { background: #e8f5e9; color: #2e7d32; }
+.badge-mpu { background: #fff3e0; color: #e65100; }
+.badge-projek { background: #f3e5f5; color: #6a1b9a; }
+.badge-wajib { background: #e8eaf6; color: #283593; }
+
+.prasyarat-none { color: var(--text-light); font-style: italic; font-size: .82rem; }
+
+.kursus-table tfoot td {
+  background: var(--surface-alt);
+  font-weight: 700;
+  padding: .75rem 1rem;
+  border-top: 2px solid var(--border);
+}
+
+.kursus-nota {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem .75rem;
+  margin-top: .75rem;
+  padding: .65rem 1rem;
+  background: var(--info-bg);
+  border: 1px solid #b3cff5;
+  border-radius: var(--radius-sm);
+  font-size: .82rem;
+  color: var(--info);
+  line-height: 1.6;
+}
+.kursus-nota strong { color: var(--primary); font-size: .85rem; }
+.kursus-nota code {
+  background: rgba(21,101,192,.1);
+  color: var(--info);
+  padding: .05rem .35rem;
+  border-radius: 3px;
+  font-size: .8rem;
+}
+
+/* ============================================================
+   JADUAL WAKTU
+   ============================================================ */
+.jadual-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.jadual-img-container {
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+}
+
+.jadual-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  cursor: zoom-in;
+  transition: transform .2s;
+}
+.jadual-img:hover { transform: scale(1.01); }
+
+.jadual-info {
+  padding: .9rem 1.25rem;
+  background: var(--surface-alt);
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.jadual-keterangan { font-size: .88rem; color: var(--text-muted); }
+
+.jadual-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 3rem;
+  text-align: center;
+  color: var(--text-muted);
+  min-height: 250px;
+}
+.jadual-placeholder .placeholder-icon { font-size: 3rem; }
+.jadual-placeholder p { font-size: .9rem; }
+.jadual-placeholder small { font-size: .78rem; color: var(--text-light); }
+
+/* ============================================================
+   ANUGERAH KETUA JABATAN
+   ============================================================ */
+.anugerah-semester-block { margin-bottom: 2rem; }
+
+.anugerah-semester-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+  padding: .6rem 1rem;
+  background: var(--surface-alt);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  border-bottom: 2px solid var(--primary);
+}
+
+.anugerah-list {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-top: none;
+  border-radius: 0 0 var(--radius) var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.anugerah-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .9rem 1.25rem;
+  border-bottom: 1px solid var(--border-light);
+  transition: background .15s;
+}
+.anugerah-item:last-child { border-bottom: none; }
+.anugerah-item:hover { background: var(--surface-alt); }
+
+.anugerah-rank {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: .95rem;
+  flex-shrink: 0;
+}
+.rank-1 { background: #fff8e1; color: #f9a825; border: 2px solid #f9a825; }
+.rank-2 { background: #f5f5f5; color: #757575; border: 2px solid #bdbdbd; }
+.rank-3 { background: #fff3e0; color: #ef6c00; border: 2px solid #ef6c00; }
+.rank-other { background: var(--surface-alt); color: var(--text-muted); border: 2px solid var(--border); font-size: .82rem; }
+
+.anugerah-info { flex: 1; min-width: 0; }
+
+.anugerah-nama {
+  font-weight: 700;
+  font-size: .95rem;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.anugerah-matrik {
+  font-size: .78rem;
+  color: var(--text-light);
+  margin-top: .15rem;
+}
+
+.anugerah-trophy {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.anugerah-empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: .9rem;
+}
+
+/* ============================================================
+   LIGHTBOX
+   ============================================================ */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.85);
+  z-index: 1000;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  animation: fadeIn .2s ease;
+}
+.lightbox-overlay.open { display: flex; }
+
+.lightbox-content {
+  position: relative;
+  max-width: min(1100px, 95vw);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -2.5rem;
+  right: 0;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+  opacity: .8;
+  transition: opacity .2s;
+}
+.lightbox-close:hover { opacity: 1; }
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+  box-shadow: var(--shadow-lg);
+}
+
+.lightbox-caption {
+  color: rgba(255,255,255,.75);
+  font-size: .85rem;
+  text-align: center;
+}
+
+/* ============================================================
+   SHARED / UTILITIES
+   ============================================================ */
+.empty-state, .loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: .9rem;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid var(--border);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+}
+
+/* -- Footer -- */
+.dash-footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+  padding: 1rem;
+  font-size: .78rem;
+  color: var(--text-light);
+  margin-top: auto;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 640px) {
+  .dash-header { padding: 0 1rem; }
+  .header-titles h1 { font-size: .95rem; }
+  .semester-badge { display: none; }
+  .dash-main { padding: 1.25rem .9rem; }
+  .announcement-grid { grid-template-columns: 1fr; }
+  .kursus-table th, .kursus-table td { padding: .6rem .75rem; font-size: .82rem; }
+  .nav-tab { padding: 0 .9rem; font-size: .82rem; }
+  .tab-label { display: none; }
+  .tab-icon { font-size: 1.3rem; }
+  .pdf-iframe { height: 500px; }
+  .login-container { padding: 2rem 1.25rem; }
+}
+
+@media (max-width: 400px) {
+  .btn-logout span:not(:first-child) { display: none; }
+}

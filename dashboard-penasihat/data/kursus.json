@@ -1,0 +1,422 @@
+{
+  "program": "Diploma in Information Technology (DIT)",
+  "trek": "SAD — Systems Analysis and Design",
+  "senarai_semester": [
+    {
+      "semester": "Semester 1 (Sesi I 25/26)",
+      "jumlah_kredit": 16,
+      "kursus": [
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24031",
+          "nama": "Sukan 1",
+          "jam_kuliah": 0,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 1,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24041",
+          "nama": "Kelab/Persatuan 1",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 0,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24XX1",
+          "nama": "Unit Beruniform 1",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 0,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU22153",
+          "nama": "English for Digital Technology",
+          "jam_kuliah": 2,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DBM10143",
+          "nama": "Calculus and Algebra",
+          "jam_kuliah": 2,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC10263",
+          "nama": "Computer Architecture",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC10273",
+          "nama": "Operating Systems",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC10353",
+          "nama": "Programming Fundamentals",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        }
+      ]
+    },
+    {
+      "semester": "Semester 2 (Sesi II 25/26)",
+      "jumlah_kredit": 18,
+      "kursus": [
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU23162",
+          "nama": "Pengajian Islam*",
+          "jam_kuliah": 1,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 2,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU23272",
+          "nama": "Pendidikan Moral**",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 0,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24051",
+          "nama": "Sukan 2",
+          "jam_kuliah": 0,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 1,
+          "prasyarat": "MPU24031"
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24061",
+          "nama": "Kelab/Persatuan 2",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 0,
+          "prasyarat": "MPU24041"
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU24XX1",
+          "nama": "Unit Beruniform 2",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 0,
+          "prasyarat": "MPU24XX1"
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DBM20153",
+          "nama": "Discrete Mathematics",
+          "jam_kuliah": 2,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC20283",
+          "nama": "Database Fundamentals",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC20293",
+          "nama": "Network and Data Communication",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC20313",
+          "nama": "Cybersecurity Fundamentals",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK20013",
+          "nama": "Web Design Technology",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        }
+      ]
+    },
+    {
+      "semester": "Semester 3 (Sesi I 26/27)",
+      "jumlah_kredit": 18,
+      "kursus": [
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DBM30263",
+          "nama": "Statistics and Probability",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC30333",
+          "nama": "Ethics in Computing",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK30023",
+          "nama": "User Experience Fundamentals",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK30033",
+          "nama": "Cyberpreneurship",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK30053",
+          "nama": "Object Oriented Programming",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Structure Elective",
+          "kod": "DFP30313",
+          "nama": "Digital Multimedia",
+          "jam_kuliah": 1,
+          "jam_amali": 4,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        }
+      ]
+    },
+    {
+      "semester": "Semester 4 (Sesi II 26/27)",
+      "jumlah_kredit": 19,
+      "kursus": [
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU21082",
+          "nama": "Perlembagaan dan Masyarakat Berintegriti",
+          "jam_kuliah": 1,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 2,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Core Computing",
+          "kod": "DFC40343",
+          "nama": "System Analysis and Design Fundamentals",
+          "jam_kuliah": 2,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK40063",
+          "nama": "Server Administration",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK40073",
+          "nama": "Cloud Computing",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Structure Elective (Pilih 1)",
+          "kod": "DFP40532",
+          "nama": "Business Intelligence",
+          "jam_kuliah": 1,
+          "jam_amali": 2,
+          "jam_tutorial": 0,
+          "kredit": 2,
+          "prasyarat": "DFC20283"
+        },
+        {
+          "klasifikasi": "Structure Elective (Pilih 1)",
+          "kod": "DFP40443",
+          "nama": "Full Stack Web Development",
+          "jam_kuliah": 1,
+          "jam_amali": 4,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": "DFC20283, DFK20013"
+        },
+        {
+          "klasifikasi": "Structure Elective (Pilih 1)",
+          "kod": "DFP40453",
+          "nama": "Mobile Application Development",
+          "jam_kuliah": 1,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": "DFK30053"
+        }
+      ]
+    },
+    {
+      "semester": "Semester 5 (Sesi I 27/28)",
+      "jumlah_kredit": 17,
+      "kursus": [
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "MPU22162",
+          "nama": "Responsible Artificial Intelligence and Ethics",
+          "jam_kuliah": 2,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 2,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Compulsory",
+          "kod": "DUE40192",
+          "nama": "Professional English for Employment",
+          "jam_kuliah": 1,
+          "jam_amali": 0,
+          "jam_tutorial": 2,
+          "kredit": 2,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK50083",
+          "nama": "Python Programming",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Discipline Core",
+          "kod": "DFK50093",
+          "nama": "Computer Network Security",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": ""
+        },
+        {
+          "klasifikasi": "Structure Elective",
+          "kod": "DFP50463",
+          "nama": "Java-Based Application Development",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 3,
+          "prasyarat": "DFC20283, DFK30053"
+        },
+        {
+          "klasifikasi": "Project",
+          "kod": "DFT50194",
+          "nama": "Integrated Project",
+          "jam_kuliah": 2,
+          "jam_amali": 3,
+          "jam_tutorial": 0,
+          "kredit": 4,
+          "prasyarat": "All Core Computing"
+        }
+      ]
+    },
+    {
+      "semester": "Semester 6 (Sesi II 27/28)",
+      "jumlah_kredit": 9,
+      "kursus": [
+        {
+          "klasifikasi": "Industrial Training",
+          "kod": "DUT60089",
+          "nama": "Industrial Training",
+          "jam_kuliah": 0,
+          "jam_amali": 0,
+          "jam_tutorial": 0,
+          "kredit": 9,
+          "prasyarat": ""
+        }
+      ]
+    }
+  ]
+}

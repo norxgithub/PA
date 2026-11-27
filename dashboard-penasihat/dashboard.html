@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Class Info Hub</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dashboard-page">
+
+  <!-- HEADER -->
+  <header class="dash-header">
+    <div class="header-left">
+      <span class="header-icon">🎓</span>
+      <div class="header-titles">
+        <h1 id="header-title">My Class Info Hub</h1>
+        <p id="header-subtitle" class="header-subtitle">Memuatkan...</p>
+      </div>
+    </div>
+    <div class="header-right">
+      <span class="semester-badge" id="header-semester">—</span>
+      <button class="btn-logout" id="logoutBtn" title="Log Keluar">⬅ Log Keluar</button>
+    </div>
+  </header>
+
+  <!-- NAVIGATION TAB -->
+  <nav class="dash-nav" role="tablist" aria-label="Bahagian dashboard">
+    <button class="nav-tab active" data-tab="hebahan" role="tab" aria-selected="true">
+      <span class="tab-icon">📢</span>
+      <span class="tab-label">Hebahan</span>
+    </button>
+    <button class="nav-tab" data-tab="kalender" role="tab" aria-selected="false">
+      <span class="tab-icon">📅</span>
+      <span class="tab-label">Kalender Akademik</span>
+    </button>
+    <button class="nav-tab" data-tab="kursus" role="tab" aria-selected="false">
+      <span class="tab-icon">📚</span>
+      <span class="tab-label">Struktur Kursus</span>
+    </button>
+    <button class="nav-tab" data-tab="jadual" role="tab" aria-selected="false">
+      <span class="tab-icon">🕐</span>
+      <span class="tab-label">Jadual Waktu</span>
+    </button>
+    <button class="nav-tab" data-tab="anugerah" role="tab" aria-selected="false">
+      <span class="tab-icon">🏆</span>
+      <span class="tab-label">Anugerah</span>
+    </button>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="dash-main">
+
+    <!-- ===== TAB: HEBAHAN ===== -->
+    <section class="tab-content active" id="tab-hebahan" role="tabpanel">
+      <div class="section-header">
+        <h2>📢 Hebahan Terkini</h2>
+        <p class="section-desc">Maklumat dan pengumuman terkini daripada penasihat akademik anda.</p>
+      </div>
+      <div class="announcement-grid" id="announcement-grid">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Memuatkan hebahan...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TAB: KALENDER AKADEMIK ===== -->
+    <section class="tab-content" id="tab-kalender" role="tabpanel">
+      <div class="section-header">
+        <h2>📅 Kalender Akademik</h2>
+        <p class="section-desc">Kalender akademik rasmi untuk semester semasa. Klik butang di bawah untuk muat turun.</p>
+      </div>
+      <div class="pdf-controls">
+        <span class="pdf-label" id="kalender-label">Kalender Akademik</span>
+        <div class="pdf-buttons">
+          <a id="kalender-download" href="#" download class="btn-secondary" target="_blank">
+            ⬇ Muat Turun PDF
+          </a>
+          <a id="kalender-newtab" href="#" class="btn-secondary" target="_blank">
+            🔗 Buka Tab Baru
+          </a>
+        </div>
+      </div>
+      <div class="pdf-viewer-wrap">
+        <iframe
+          id="kalender-iframe"
+          class="pdf-iframe"
+          title="Kalender Akademik PDF"
+          src=""
+        ></iframe>
+        <div class="pdf-fallback" id="kalender-fallback">
+          <div class="fallback-icon">📄</div>
+          <p>Fail PDF tidak dapat dipapar secara terus dalam pelayar ini.</p>
+          <a id="kalender-fallback-link" href="#" target="_blank" class="btn-primary">Buka PDF</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TAB: STRUKTUR KURSUS ===== -->
+    <section class="tab-content" id="tab-kursus" role="tabpanel">
+      <div class="section-header">
+        <h2>📚 Struktur Kursus</h2>
+        <p class="section-desc">Senarai kursus yang perlu didaftarkan bagi setiap semester.</p>
+      </div>
+      <div class="kursus-filter">
+        <label for="kursus-semester-select">Pilih Semester:</label>
+        <select id="kursus-semester-select" class="select-input">
+          <option value="">— Pilih Semester —</option>
+        </select>
+      </div>
+      <div id="kursus-content">
+        <div class="empty-state">
+          <p>Sila pilih semester di atas untuk melihat senarai kursus.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TAB: JADUAL WAKTU ===== -->
+    <section class="tab-content" id="tab-jadual" role="tabpanel">
+      <div class="section-header">
+        <h2>🕐 Jadual Waktu Kelas</h2>
+        <p class="section-desc">Jadual waktu kelas untuk semester semasa. Klik imej untuk besarkan.</p>
+      </div>
+      <div class="jadual-filter">
+        <label for="jadual-semester-select">Pilih Semester:</label>
+        <select id="jadual-semester-select" class="select-input">
+          <option value="">— Pilih Semester —</option>
+        </select>
+      </div>
+      <div id="jadual-content">
+        <div class="empty-state">
+          <p>Sila pilih semester di atas untuk melihat jadual waktu.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TAB: ANUGERAH ===== -->
+    <section class="tab-content" id="tab-anugerah" role="tabpanel">
+      <div class="section-header">
+        <h2>🏆 Anugerah Ketua Jabatan</h2>
+        <p class="section-desc">Tahniah kepada pelajar cemerlang yang menerima Anugerah Ketua Jabatan.</p>
+      </div>
+      <div class="anugerah-filter">
+        <label for="anugerah-semester-select">Pilih Semester:</label>
+        <select id="anugerah-semester-select" class="select-input">
+          <option value="">Semua Semester</option>
+        </select>
+      </div>
+      <div id="anugerah-content">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Memuatkan data anugerah...</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX MODAL untuk imej jadual -->
+  <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Paparan gambar jadual">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+      <img class="lightbox-img" id="lightboxImg" src="" alt="Jadual waktu kelas" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="dash-footer">
+    <p>My Class Info Hub &copy; <span id="tahun-dash"></span> &bull; Maklumat dikemaskini oleh penasihat akademik</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

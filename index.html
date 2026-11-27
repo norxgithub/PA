@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Class Info Hub — Log Masuk</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="login-page">
+
+  <div class="login-container">
+    <div class="login-logo">
+      <div class="login-icon">🎓</div>
+      <h1>My Class Info Hub</h1>
+      <p class="login-subtitle" id="kelas-label">Memuatkan...</p>
+    </div>
+
+    <form class="login-form" id="loginForm">
+      <div class="form-group">
+        <label for="password">Kata Laluan Kelas</label>
+        <div class="password-wrapper">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan kata laluan"
+            autocomplete="current-password"
+            required
+          />
+          <button type="button" class="toggle-pw" id="togglePw" aria-label="Papar/sembunyi kata laluan">
+            👁
+          </button>
+        </div>
+      </div>
+
+      <div class="form-error" id="loginError" role="alert" aria-live="polite"></div>
+
+      <button type="submit" class="btn-login" id="loginBtn">
+        <span class="btn-text">Log Masuk</span>
+        <span class="btn-spinner" aria-hidden="true"></span>
+      </button>
+    </form>
+
+    <p class="login-footer-note">
+      Lupa kata laluan? Hubungi penasihat akademik anda.
+    </p>
+  </div>
+
+  <footer class="page-footer">
+    <p>My Class Info Hub &copy; <span id="tahun"></span></p>
+  </footer>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "semester_semasa": "Semester 1 2024/2025",
+  "anugerah": [
+    {
+      "semester": "Semester 1 2023/2024",
+      "penerima": [
+        { "no_matrik": "2021001", "nama": "Ahmad Hafizi bin Abdullah", "hpnm": 3.95 },
+        { "no_matrik": "2021008", "nama": "Nurul Ain binti Zakaria", "hpnm": 3.92 },
+        { "no_matrik": "2021015", "nama": "Muhammad Izzat bin Rosli", "hpnm": 3.88 }
+      ]
+    },
+    {
+      "semester": "Semester 2 2023/2024",
+      "penerima": [
+        { "no_matrik": "2021001", "nama": "Ahmad Hafizi bin Abdullah", "hpnm": 3.97 },
+        { "no_matrik": "2021022", "nama": "Siti Hajar binti Mohd Noor", "hpnm": 3.90 },
+        { "no_matrik": "2021008", "nama": "Nurul Ain binti Zakaria", "hpnm": 3.89 }
+      ]
+    },
+    {
+      "semester": "Semester 1 2024/2025",
+      "penerima": [
+        { "no_matrik": "2021008", "nama": "Nurul Ain binti Zakaria", "hpnm": 3.98 },
+        { "no_matrik": "2021001", "nama": "Ahmad Hafizi bin Abdullah", "hpnm": 3.94 },
+        { "no_matrik": "2022003", "nama": "Fatin Nabilah binti Hamdan", "hpnm": 3.91 }
+      ]
+    }
+  ]
+}

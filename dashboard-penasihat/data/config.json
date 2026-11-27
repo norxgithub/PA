@@ -1,0 +1,34 @@
+{
+  "kalender_pdf": "data/kalendar-akademik.pdf",
+  "semester_semasa": "Semester II 2026/2027",
+  "jadual": [
+    {
+      "semester": "Semester 1 (Sesi I 25/26)",
+      "fail_imej": "data/images/jadual-sem1-sesi1-2526.jpg",
+      "keterangan": "Jadual Waktu DIT1D — Sesi I 2025/2026 (Kuatkuasa: 03 Ogos 2025)"
+    },
+    {
+      "semester": "Semester 2 (Sesi II 25/26)",
+      "fail_imej": "data/images/jadual-sem2-sesi2-2526.jpg",
+      "keterangan": "Jadual Waktu DIT2D — Sesi II 2025/2026 (Kuatkuasa: 11 Januari 2026)"
+    },
+    {
+      "semester": "Semester 3 (Sesi I 26/27)",
+      "fail_imej": "data/images/jadual-sem3-sesi1-2627.jpg",
+      "keterangan": "Jadual Waktu DIT3D — Sesi I 2026/2027 (Kuatkuasa: 28 Jun 2026)"
+    },
+    {
+      "semester": "Semester 4 (Sesi II 26/27)",
+      "fail_imej": "data/images/jadual-sem4-sesi2-2627.jpg",
+      "keterangan": "Jadual Waktu DIT4D — Sesi II 2026/2027 (Kuatkuasa: 29 November 2026)"
+    }
+  ],
+  "maklumat_am": {
+    "kelas": "DIT 4D",
+    "trek": "SAD",
+    "penasihat": "Nor Hasimah binti Abd Rahman",
+    "jabatan": "Jabatan Teknologi Maklumat dan Komunikasi",
+    "jabatan_singkat": "JTMK",
+    "institusi": "POLIMAS"
+  }
+}
